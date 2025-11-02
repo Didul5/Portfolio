@@ -1,0 +1,21 @@
+{
+  "name": "renewable-energy-portfolio",
+  "version": "1.0.0",
+  "description": "FT-IV Renewable Energy Portfolio - Interactive website showcasing hybrid energy systems, biomass, and geothermal power",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve .",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "renewable-energy",
+    "biogas",
+    "wind-energy",
+    "biomass",
+    "geothermal",
+    "portfolio",
+    "ft-iv"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
